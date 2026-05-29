@@ -10,11 +10,13 @@
 import sidebarScroll from './partials/sidebar.js'
 import snippets from './partials/snippets.js'
 import stickyNav from './partials/sticky.js'
+import theme from './partials/theme.js'
 import tocDrawer from './partials/toc.js'
 
 export default () => {
   sidebarScroll()
   snippets()
   stickyNav()
+  theme()
   tocDrawer()
 }
